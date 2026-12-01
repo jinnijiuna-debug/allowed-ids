@@ -1,1 +1,2 @@
-# allowed-ids
+7600e899afb7c53e
+5a8f329465befdfe
